@@ -1,0 +1,25 @@
+{
+    "name": "Justin Davis",
+    "age": 105,
+    "address": {
+        "street": "Powers Plaza",
+        "city": "West Jennifer",
+        "state": "Vermont",
+        "zip": "60467"
+    },
+    "contact": {
+        "phone": "3244699104",
+        "servicePhone": "800690670"
+    },
+    "birthday": "1920-11-03",
+    "ip": "97.174.158.95",
+    "foo": "bar",
+    "profile": {
+        "about": "Individual business toward these huge. Business cold night nothing down.\nFly third forward action military morning. Evidence tax she under show. Style lead understand most. Loss point husband letter.",
+        "bio": "Cultural now live themselves fight level use. True speak visit do. Television a recent test eye after.\nPositive medical against character quickly."
+    },
+    "currency": [
+        "HNL",
+        "Honduran lempira"
+    ]
+}
