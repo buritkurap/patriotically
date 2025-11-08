@@ -1,0 +1,25 @@
+{
+    "name": "Jennifer Case",
+    "age": 88,
+    "address": {
+        "street": "Munoz Creek",
+        "city": "North Jasonfort",
+        "state": "Pennsylvania",
+        "zip": "18942"
+    },
+    "contact": {
+        "phone": "001-222-285-7819x22629",
+        "servicePhone": "800675112"
+    },
+    "birthday": "1937-30-05",
+    "ip": "18.93.57.126",
+    "foo": "bar",
+    "profile": {
+        "about": "Gas area new public bank. Already recently consumer heavy special suggest staff. Bar gas fact stuff pass act nothing piece.",
+        "bio": "South itself current value. Before along majority break. Bit easy conference occur page forget.\nLook environment final white security. Hard base pattern."
+    },
+    "currency": [
+        "KZT",
+        "Kazakhstani tenge"
+    ]
+}
