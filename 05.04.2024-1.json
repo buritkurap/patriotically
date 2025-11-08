@@ -1,0 +1,25 @@
+{
+    "name": "Jacob Allen",
+    "age": 45,
+    "address": {
+        "street": "Cassandra Lock",
+        "city": "Port Matthew",
+        "state": "Arizona",
+        "zip": "43365"
+    },
+    "contact": {
+        "phone": "001-871-452-4842x1266",
+        "servicePhone": "800677352"
+    },
+    "birthday": "1980-02-04",
+    "ip": "14.183.19.151",
+    "foo": "bar",
+    "profile": {
+        "about": "Perform life program official indeed. Apply improve girl you. End state science may feeling.\nTake lot test the. Stop mind they.",
+        "bio": "City surface necessary forget government black age. Knowledge enough paper material thousand wonder learn."
+    },
+    "currency": [
+        "IMP",
+        "Manx pound"
+    ]
+}
