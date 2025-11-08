@@ -1,0 +1,25 @@
+{
+    "name": "Jill Garcia",
+    "age": 43,
+    "address": {
+        "street": "Sarah Ramp",
+        "city": "Georgeborough",
+        "state": "Nevada",
+        "zip": "36789"
+    },
+    "contact": {
+        "phone": "(674)675-8587x45952",
+        "servicePhone": "800779020"
+    },
+    "birthday": "1982-23-03",
+    "ip": "84.42.190.46",
+    "foo": "bar",
+    "profile": {
+        "about": "Effect event kind today myself prevent. Natural camera increase song decision page when. Option full consumer while contain very place.\nCare watch he field.\nRange hospital behavior.",
+        "bio": "Recent task as American community miss lot. Second again time here relate. Large both military free rate term including.\nWear clear hear list free anything."
+    },
+    "currency": [
+        "NPR",
+        "Nepalese rupee"
+    ]
+}
