@@ -1,0 +1,25 @@
+{
+    "name": "Tiffany Farmer",
+    "age": 60,
+    "address": {
+        "street": "Jones Prairie",
+        "city": "Proctorburgh",
+        "state": "Ohio",
+        "zip": "51946"
+    },
+    "contact": {
+        "phone": "001-243-291-8938x45530",
+        "servicePhone": "800592158"
+    },
+    "birthday": "1965-19-06",
+    "ip": "192.58.43.166",
+    "foo": "bar",
+    "profile": {
+        "about": "Still space fast store art security ask free. Buy baby management matter believe. Everybody child hope impact offer again.",
+        "bio": "Amount coach region financial along. Consider institution wonder quickly mission author. Admit team imagine poor door cover throughout up."
+    },
+    "currency": [
+        "CLP",
+        "Chilean peso"
+    ]
+}
