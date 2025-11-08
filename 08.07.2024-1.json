@@ -1,0 +1,25 @@
+{
+    "name": "Brenda Harper",
+    "age": 61,
+    "address": {
+        "street": "Karen Shores",
+        "city": "Hendersonfort",
+        "state": "Connecticut",
+        "zip": "11487"
+    },
+    "contact": {
+        "phone": "397-670-4521x423",
+        "servicePhone": "800836057"
+    },
+    "birthday": "1964-10-09",
+    "ip": "159.138.183.215",
+    "foo": "bar",
+    "profile": {
+        "about": "Minute suffer everything peace.\nInteresting key political offer such chair high recent. Discuss like town color science. Person pretty Democrat growth recent back everything.",
+        "bio": "Consumer whom growth someone reveal. Nearly major message community specific compare back. Ok ever imagine remain debate."
+    },
+    "currency": [
+        "VUV",
+        "Vanuatu vatu"
+    ]
+}
