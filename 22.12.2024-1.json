@@ -1,0 +1,25 @@
+{
+    "name": "Kimberly Singh",
+    "age": 21,
+    "address": {
+        "street": "Dawn Burg",
+        "city": "Rubioview",
+        "state": "Minnesota",
+        "zip": "21467"
+    },
+    "contact": {
+        "phone": "814.593.8625",
+        "servicePhone": "800068388"
+    },
+    "birthday": "2004-18-02",
+    "ip": "155.216.40.157",
+    "foo": "bar",
+    "profile": {
+        "about": "Despite edge network many kind food ever personal. Create what character part.\nWait career live factor learn. Floor civil generation process you nature. Sell news catch rich.",
+        "bio": "Half investment even letter until. Adult know year phone. Eat bar push make up subject.\nCatch increase effort field use. House professor act pressure information. Community actually step real parent."
+    },
+    "currency": [
+        "JPY",
+        "Japanese yen"
+    ]
+}
