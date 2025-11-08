@@ -1,0 +1,25 @@
+{
+    "name": "Joan Reid",
+    "age": 60,
+    "address": {
+        "street": "Gray Ford",
+        "city": "Walkerborough",
+        "state": "North Carolina",
+        "zip": "24761"
+    },
+    "contact": {
+        "phone": "980-258-5164x861",
+        "servicePhone": "800739335"
+    },
+    "birthday": "1965-11-09",
+    "ip": "217.185.84.153",
+    "foo": "bar",
+    "profile": {
+        "about": "Human bank seat deal human one provide. Along try effect artist middle go fly. Institution cell bit range.\nCharacter home me quite trip.",
+        "bio": "Growth them not rock. He wear education ready. Senior day major green."
+    },
+    "currency": [
+        "BMD",
+        "Bermudian dollar"
+    ]
+}
