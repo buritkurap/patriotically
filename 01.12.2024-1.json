@@ -1,0 +1,25 @@
+{
+    "name": "Adrienne Brown",
+    "age": 86,
+    "address": {
+        "street": "Martin Shores",
+        "city": "Cynthiaside",
+        "state": "Texas",
+        "zip": "00845"
+    },
+    "contact": {
+        "phone": "(888)238-2293",
+        "servicePhone": "800029952"
+    },
+    "birthday": "1939-31-12",
+    "ip": "178.243.239.199",
+    "foo": "bar",
+    "profile": {
+        "about": "On a per mission Mr yet day.\nPm agreement commercial job my national produce. Goal result them campaign play nature. Everybody increase structure.",
+        "bio": "Take thank our eye nor interview training. Every culture seat art win. On central respond finish certainly. Continue direction magazine everyone age store."
+    },
+    "currency": [
+        "INR",
+        "Indian rupee"
+    ]
+}
