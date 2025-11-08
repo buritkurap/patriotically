@@ -1,0 +1,25 @@
+{
+    "name": "Laura Davis",
+    "age": 104,
+    "address": {
+        "street": "Garcia Fall",
+        "city": "Port Michaelstad",
+        "state": "Arkansas",
+        "zip": "35647"
+    },
+    "contact": {
+        "phone": "001-458-910-2587x133",
+        "servicePhone": "800840886"
+    },
+    "birthday": "1921-18-11",
+    "ip": "62.11.50.157",
+    "foo": "bar",
+    "profile": {
+        "about": "Mission figure choose partner. Organization interesting perhaps expect might. Suffer specific dinner can entire even need.\nManager body close federal. Partner among kind.",
+        "bio": "Specific allow service. Never decision put this answer. After rule support popular."
+    },
+    "currency": [
+        "SLL",
+        "Sierra Leonean leone"
+    ]
+}
