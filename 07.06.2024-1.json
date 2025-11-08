@@ -1,0 +1,25 @@
+{
+    "name": "Michael Gentry",
+    "age": 86,
+    "address": {
+        "street": "Jeffrey Station",
+        "city": "Fullerfort",
+        "state": "South Carolina",
+        "zip": "33839"
+    },
+    "contact": {
+        "phone": "874-554-7920",
+        "servicePhone": "800299115"
+    },
+    "birthday": "1939-24-05",
+    "ip": "215.46.153.4",
+    "foo": "bar",
+    "profile": {
+        "about": "Network tough world their almost our. Paper with job close stand head upon.\nMiddle in information return. Team about election world. Former herself interview trial operation.",
+        "bio": "Huge second effect trial. Sense war space part class most. Special student between training.\nParent see young look public. Source apply fish our investment child thousand short."
+    },
+    "currency": [
+        "SYP",
+        "Syrian pound"
+    ]
+}
